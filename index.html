@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Download Page</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    color:#fff;
+    text-align:center;
+}
+.container{
+    max-width:500px;
+    margin:auto;
+    padding:20px;
+}
+.app-icon{
+    width:120px;
+    height:120px;
+    border-radius:20px;
+    margin-top:20px;
+}
+h1{
+    font-size:24px;
+    margin:15px 0 5px;
+}
+p{
+    font-size:14px;
+    opacity:0.8;
+}
+.info-box{
+    background:#1e293b;
+    padding:10px;
+    margin:15px 0;
+    border-radius:10px;
+    font-size:14px;
+}
+.btn{
+    display:block;
+    background:#22c55e;
+    color:white;
+    padding:15px;
+    margin:20px 0;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    font-size:16px;
+    cursor:pointer;
+}
+.btn:hover{
+    background:#16a34a;
+}
+.timer-box{
+    display:none;
+    margin-top:15px;
+    font-size:18px;
+    color:#fbbf24;
+}
+.ad-box{
+    margin:15px 0;
+    padding:10px;
+    background:#111827;
+    border-radius:10px;
+    font-size:13px;
+    color:#9ca3af;
+}
+</style>
+</head>
+<body>
+<!-- 🔥 POPUNDER SCRIPT -->
+<script src="https://pl28205391.effectivecpmnetwork.com/59/9c/b6/599cb601c0ee6016228879e7f833b1fd.js"></script>
+<div class="container">
+    <!-- APP ICON -->
+    <img src="YOUR_APP_ICON_LINK" class="app-icon">
+    <!-- APP NAME -->
+    <h1>YOUR APP NAME</h1>
+    <!-- DESCRIPTION -->
+    <p>Short description of your app goes here.</p>
+    <!-- INFO -->
+    <div class="info-box">
+        File Size: 25 MB <br>
+        Version: 1.0.0 <br>
+        Type: APK / Website
+    </div>
+    <!-- 🔥 DIRECT AD SCRIPT -->
+    <div class="ad-box">
+        <script src="https://www.effectivecpmnetwork.com/qvung0nd75?key=ccee145104792286e9dbeb100acc0bd6"></script>
+        Direct Ad Area
+    </div>
+    <!-- BUTTON -->
+    <a class="btn" onclick="startTimer()">Continue to Download</a>
+    <!-- TIMER -->
+    <div class="timer-box" id="timerBox">
+        Redirecting in <span id="time">15</span> seconds...
+    </div>
+</div>
+<script>
+function startTimer(){
+    let time = 15;
+    document.getElementById("timerBox").style.display = "block";
+    document.getElementById("time").innerText = time;
+    let countdown = setInterval(function(){
+        time--;
+        document.getElementById("time").innerText = time;
+        if(time <= 0){
+            clearInterval(countdown);
+            window.location.href = "https://play.google.com/store/apps/details?id=com.imo.android.imoimbeta";
+        }
+    }, 1000);
+}
+</script>
+</body>
+</html>
